@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎮Курсова робота🎮</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="modal.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+    
+    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.4.0/model-viewer.min.js"></script>
+</head>
+<body>
+    
+    <header>
+        <div class="logo-and-search">
+            <h1><i class="fas fa-gamepad"></i>Титичко</h1> 
+            <input type="text" placeholder="Введіть назву гри..." class="search-input-header">
+        </div>
+    </header>
+
+    <main>
+        
+        <section class="hero-section">
+            <div class="hero-content">
+                <h1>TyTyCHKO</h1>
+                <p class="tagline">Ваш найкращий гід у світі інтерактивних розваг. Фільтруйте, шукайте та відкривайте нові ігри!</p>
+                <a href="#catalog" class="btn-primary-hero go-to-catalog">Перейти до Каталогу <i class="fas fa-arrow-right"></i></a>
+            </div>
+            
+            <div class="hero-image-3d">
+                <model-viewer 
+                    class="model-viewer-3d"
+                    alt="3D модель контролера PS5" 
+                    src="ps5_controller.glb" 
+                    shadow-intensity="1" 
+                    camera-controls 
+                    auto-rotate 
+                    autoplay 
+                    ar 
+                    exposure="0.9"
+                    rotation-per-second="15deg"
+                    disable-zoom
+                ></model-viewer>
+            </div>
+        </section>
+        
+        <section class="about-project-section">
+            <div class="container">
+                <div class="project-info-card">
+                    <h2>Про проєкт та команду</h2>
+                    <div class="info-details-grid">
+                        
+                        <div class="project-details-text">
+    <h3>Мета та функціонал</h3>
+    <p>
+        Цей інтерактивний веб-каталог є моїм курсовим проєктом, основною метою якого є демонстрація практичних навичок у створенні повноцінного клієнтського застосунку без використання фреймворків чи зовнішніх бібліотек (за винятком Model-Viewer для 3D). Проєкт виступає як ефективний інструмент для швидкого пошуку та аналізу інформації про відеоігри.
+    </p>
+    
+    <h3>Ключові технології</h3>
+    <ul>
+        <li>HTML5 (Семантична розмітка): Для створення чіткої та доступної структури контенту.</li>
+        <li>CSS3 (Flexbox, Grid, Анімації): Застосування сучасних CSS-методів для створення адаптивного макета, неонової стилістики та динамічних 3D-ефектів.</li>
+        <li>JavaScript ES6+ (Vanilla JS): Основна логіка проєкту. Використовується для роботи з JSON-даними, динамічного рендерингу карток, реалізації механізмів фільтрації та пошуку на стороні клієнта.</li>
+        <li>Google Model-Viewer: Інтеграція 3D-моделі джойстика (створеної у Blender) для підвищення візуальної привабливості Hero-секції.</li>
+    </ul>
+
+    <h3>Мета Проєкту:</h3>
+    <p>
+        Каталог розроблений для швидкого та зручного пошуку ігор за різними критеріями. Головний акцент зроблено на ефективності клієнтської логіки, чистому коді та створенні привабливого інтерфейсу в ігровій тематиці.
+    </p>
+</div>
+
+                        <div class="author-cards-container">
+                            
+                            <div class="author-summary">
+                                <h3>Розробник</h3>
+                                <div class="author-avatar-placeholder"><i class="fas fa-code"></i></div>
+                                <p>Ім'я: Владислав Палагунич</p>
+                                <p>Роль: Full-Stack Developer</p>
+                            </div>
+                            
+                            <div class="author-summary designer-card">
+                                <h3>Дизайнер</h3>
+                                <div class="author-avatar-placeholder"><i class="fas fa-palette"></i></div>
+                                <p>Ім'я: Владислав Палагунич</p>
+                                <p>Роль: UI/UX Designer</p>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="features-section">
+            <div class="container">
+                <h2>Ключові можливості каталогу</h2>
+                <div class="feature-cards">
+                    <div class="feature-card">
+                        <i class="fas fa-search"></i>
+                        <h3>Швидкий пошук</h3>
+                        <p>Миттєвий пошук за назвою гри в реальному часі.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-filter"></i>
+                        <h3>Гнучка фільтрація</h3>
+                        <p>Фільтруйте за жанрами, розробниками та платформами, щоб знайти ідеальний тайтл.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-table"></i>
+                        <h3>Детальні дані</h3>
+                        <p>Перегляд вимог, оцінок критиків та режимів гри в модальному вікні.</p>
+                    </div>
+                    <div class="feature-card">
+                        <i class="fas fa-bolt"></i>
+                        <h3>Оптимізовано</h3>
+                        <p>Уся логіка фільтрації та рендерингу виконується на стороні клієнта (JavaScript) для максимальної швидкості.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <div id="catalog" class="main-layout-content hidden-on-home">
+            
+            <section id="game-list">
+                <p>Завантаження даних...</p>
+            </section>
+            
+            <aside id="filters-sidebar">
+                <h2><i class="fas fa-filter"></i> Фільтри</h2> 
+                
+                <details class="filter-accordion" open>
+                    <summary>ВИДАВЕЦЬ <i class="fas fa-chevron-down"></i></summary>
+                    <div class="filter-content" id="filter-publisher"></div>
+                </details>
+
+                <details class="filter-accordion">
+                    <summary>РОЗРОБНИК <i class="fas fa-chevron-down"></i></summary>
+                    <div class="filter-content" id="filter-developer"></div>
+                </details>
+                
+                <details class="filter-accordion">
+                    <summary>ПЛАТФОРМА <i class="fas fa-chevron-down"></i></summary>
+                    <div class="filter-content" id="filter-platform"></div>
+                </details>
+
+                <details class="filter-accordion">
+                    <summary>ЖАНР <i class="fas fa-chevron-down"></i></summary>
+                    <div class="filter-content" id="filter-genre"></div>
+                </details>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2025 Палагунич. Усі права захищені.</p>
+            <p>Курсовий проєкт. 2 курс 7 група. </p>
+            <div class="social-links">
+                <a href="https://github.com/palahunych-vladyslav-uzhnu" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+                <a href="https://www.instagram.com/vqladlikz/?utm_source=ig_web_button_share_sheet" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" target="_blank" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="modal-container" class="hidden">
+        <div id="modal-content">
+            <button id="close-modal-btn">✖</button> 
+            <div id="game-details"></div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
